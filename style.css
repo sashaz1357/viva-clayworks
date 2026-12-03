@@ -1,0 +1,244 @@
+/*GLOBAL STYLES */
+html {box-sizing:border-box; }
+*,*:before, *:after { box-sizing: inherit; } 
+
+body { 
+  font-family: "Montserrat", sans-serif; 
+  font-size: 16px;
+  line-height: 1.5;
+  color: #3B4A3A;
+background-color:#FFF4E2;
+}
+
+
+
+/* BACKGROUNDS */
+
+.background-cream { background-color: #FFF4E2 }
+.background-green { background-color: #3B4A3A}
+.background-sage { background-color: #CED8C7}
+.background-terracotta{ background-color: #C2755B}
+
+.text-white { color: #ffffff; }
+.text-cream { color: #FFF4E2; }
+.text-green { color: #3B4A3A; }
+
+
+/* FONTS */
+
+h1 {
+	font-family: "Playfair Display", serif;
+	font-size: 50px; 
+	line-height:120%; 
+	font-weight:700; 
+}
+
+h2 {
+	font-family: "Playfair Display", serif;
+  	font-size: 40px; 
+  	line-height:120%; 
+  	font-weight:700; 
+}
+
+h3 {
+	font-family: "Playfair Display", serif;
+ 	 font-size: 27px; 
+  	line-height:120%; 
+  	font-weight:700; 
+}
+
+h4 {
+	font-family: "Playfair Display", serif;
+ 	 font-size: 27px; 
+  	line-height:120%; 
+  	font-weight:700; 
+}
+
+p{
+  font-size: 16px; 
+  line-height:140%;   
+  font-weight:400; 
+  color: #53444B;
+}
+
+
+
+/* HEADER */
+
+header {
+	background-color: #FFF4E2;
+  padding: 24px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  width: 100%;
+}
+
+
+.logo {
+	font-family: "Playfair Display", serif;
+	font-size: 28px;
+	font-weight: 700;
+	color: #3B4A3A;
+	text-decoration: none;
+}
+
+
+/* NAVIGATION */
+
+nav li { 
+	list-style:none; 
+}
+
+nav ul { display:flex; 
+justify-content: center; 
+gap: 28px; 
+padding: 0;
+margin: 0;
+}
+
+.nav-link { 
+	color: #3B4A3A; 
+	text-decoration: none; 
+	font-size: 16px;
+	font-weight:400; 
+}
+
+.nav-link:hover {
+	text-decoration: underline;
+}
+
+.nav-link.active {
+	font-weight: 600;
+	text-decoration: underline;
+}
+
+.paragraph-large { 
+  font-size: 27px; 
+  font-weight:500; 
+}
+
+
+/* BUTTONS */
+
+.button-cream {
+display: inline-block;
+color: #3B4A3A;
+padding: 12px 24px;
+background-color: #FFF4E2;
+text-decoration: none;
+font-size: 18px;
+font-weight: bold;
+}
+.button-cream:hover {
+  background-color: #CED8C7;
+}
+
+.button-green {
+	display: inline-block;
+	color: #FFF4E2;
+	padding: 20px 40px;
+	background-color: #3B4A3A;
+	text-decoration: none;
+	font-size: 18px;
+	font-weight: 600;
+}
+
+.button-green:hover {
+	background-color: #293629;
+}
+
+.button-outline {
+	display: inline-block;
+	color: #3B4A3A;
+	padding: 24px 80px;
+	border: 2px solid #3B4A3A;
+	text-decoration: none;
+	font-size: 18px;
+	font-weight: 600;
+}
+
+.button-outline:hover{
+	background-color: #3B4A3A;
+	color: #FFF4E2;
+}
+
+
+/* IMAGES */
+
+.hero-img-1{
+  background-image: url(images/viva-clayworks-1.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 680px;
+  display: flex;
+  align-items: center;
+}
+
+.card-img-wrap {
+	width: 100%;
+	aspect-ratio: 4/4.6;
+	overflow: hidden;
+}
+
+.card-img {
+	display: block;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+
+/* GENERAL */
+
+.creative-space h2{
+	font-size: 46px;
+	margin-top: 16px;
+	margin-bottom: 60px;
+}
+
+
+.creative-space p {
+	font-size: 18px;
+	max-width: 520px;
+	margin-bottom: 80px;
+	color: #3B4A3A;
+}
+
+
+.creative-space .col-lg-7 {
+	padding-left: 40px;
+}
+
+.card {
+	display: flex;
+	flex-direction: column;
+	height: 100%;
+	gap: 0;
+}
+
+.card-border {
+  padding:20px ;
+  flex-grow: 1;
+  min-height: 180px;
+}
+
+.card-border h3 {
+	margin-top: 0;
+	margin-bottom: 10px
+}
+
+.card-border p {
+	margin-top: 0;
+	color: #3B4A3A;
+}
+
+.background-sage .butto-green {
+	margin-top: 60px;
+}
+
+.button-spacing {
+	margin-top: 60px;
+}
